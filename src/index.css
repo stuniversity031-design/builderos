@@ -1,0 +1,21 @@
+@import 
+url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@300;400;500&display=swap');
+
+:root {
+  --bg:        #09090C;
+  --surface:   #111116;
+  --surface2:  #18181F;
+  --border:    #25252F;
+  --border2:   #32323E;
+  --text:      #F0F0F8;
+  --muted:     #7070A0;
+  --accent:    #7B5CFA;
+  --green:     #22D3A0;
+  --yellow:    #F5C842;
+  --red:       #F05060;
+  --radius:    10px;
+  --radius-lg: 16px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--text); font-family: 'Syne', sans-serif; }
